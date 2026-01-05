@@ -1,0 +1,6 @@
+# External Python packages required for running the API server.
+# Tested with Python 3.8+
+# External Python packages required for running the API server.
+# Tested with Python 3.8+
+flask-cors>=3.0
+
